@@ -4,8 +4,8 @@ pragma solidity ^0.8.13;
 import "node_modules/@openzeppelin/contracts/token/ERC20/ERC20.sol";
 import "node_modules/@openzeppelin/contracts/access/Ownable.sol";
 
-contract WCorn is ERC20, Ownable {
-    constructor() ERC20("WCorn", "WCORN") Ownable(msg.sender) {}
+contract CCorn is ERC20, Ownable {
+    constructor() ERC20("CCorn", "CCORN") Ownable(msg.sender) {}
 
     function mint(address _to, uint256 value) public {
         _mint(_to, value);

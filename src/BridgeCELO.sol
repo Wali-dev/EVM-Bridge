@@ -8,7 +8,7 @@ interface IBUSDT is IERC20 {
     function mint(address to, uint256 _amount) external;
     function burn(address _form, uint256 _amount) external;
 }
-contract BridgeBase is Ownable {
+contract BridgeCELO is Ownable {
     uint256 public balance;
     address public tokenAddress;
 
